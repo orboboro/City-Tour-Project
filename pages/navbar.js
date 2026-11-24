@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
         </a>
         <div class="nav-links">
           <a href="../../index.html">Homepage</a>
-          <a href="#">I nostri tour</a>
+          <a href="../tour/tour.html">I nostri tour</a>
           <a href="../about_us/about-us.html">Chi siamo</a>
           <a href="../social/social.html">Social</a>
           <a href="../recensioni/recensioni.html">Recensioni</a>

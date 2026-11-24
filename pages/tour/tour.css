@@ -1,0 +1,142 @@
+/* ---------- Colori e font ---------- */
+:root {
+    --verde: #386B50;
+    --acqua: #87B8B0;
+    --sabbia: #E8D6B4;
+    --terracotta: #D7794C;
+    --avorio: #FAF7F0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--avorio);
+    color: var(--verde);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; margin: 0 0 12px; }
+h1 { font-size: 2.6rem; }
+h2 { font-size: 2rem; }
+
+img { display: block; width: 100%; }
+
+/* ---------- Layout ---------- */
+.contenitore { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+.intro { font-size: 1.1rem; margin-bottom: 30px; }
+.piccolo { font-size: 0.85rem; margin: 0; }
+.nascosto { display: none; }
+
+.griglia { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+
+/* ---------- Card ---------- */
+.card {
+    background: white;
+    border: 2px solid var(--sabbia);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 15px 25px rgba(56, 107, 80, 0.18); }
+
+.card-foto { position: relative; height: 230px; overflow: hidden; }
+.card-foto img { height: 100%; object-fit: cover; transition: transform 0.4s; }
+.card:hover .card-foto img { transform: scale(1.05); }
+.card-durata {
+    position: absolute; top: 12px; right: 12px;
+    background: var(--sabbia); padding: 4px 12px;
+    border-radius: 20px; font-size: 0.85rem; font-weight: 700;
+}
+
+.card-testo { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.card-testo h3 { font-size: 1.5rem; }
+.card-testo em { font-weight: 400; }
+.card-testo p { margin: 0; }
+.mobilita {
+    align-self: flex-start;
+    background: rgba(135, 184, 176, 0.3);
+    padding: 2px 12px; border-radius: 20px;
+    font-size: 0.85rem; font-weight: 700;
+}
+.dettagli { background: rgba(232, 214, 180, 0.4); padding: 12px; border-radius: 12px; font-size: 0.9rem; }
+
+/* ---------- Bottoni ---------- */
+.bottone {
+    background: var(--terracotta);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: auto;
+}
+.bottone:hover { opacity: 0.9; }
+
+/* ---------- Tabella ---------- */
+.sezione-sabbia { background: rgba(232, 214, 180, 0.6); }
+.tabella-box { background: var(--avorio); border-radius: 20px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { background: var(--verde); color: var(--avorio); padding: 14px 18px; }
+td { padding: 14px 18px; border-bottom: 1px solid var(--sabbia); font-size: 0.9rem; }
+tr:hover td { background: rgba(232, 214, 180, 0.3); }
+.bottone-piccolo { padding: 8px 16px; font-size: 0.85rem; margin: 0; }
+
+/* ---------- Manifesto ---------- */
+.manifesto { background: var(--verde); color: var(--avorio); padding: 40px; border-radius: 24px; }
+.manifesto ul { padding-left: 20px; color: var(--sabbia); }
+.manifesto .bottone { margin-top: 10px; }
+
+/* ---------- Footer ---------- */
+footer { background: var(--verde); color: var(--avorio); text-align: center; padding: 35px 20px; }
+footer p { margin: 4px 0; }
+
+/* ---------- Finestra (modale) ---------- */
+.modale { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 15px; }
+.modale.nascosto { display: none; }
+.modale-sfondo { position: absolute; inset: 0; background: rgba(56, 107, 80, 0.8); }
+.modale-box {
+    position: relative; width: 100%; max-width: 700px; max-height: 90vh;
+    background: var(--avorio); border-radius: 24px; overflow: hidden;
+    display: flex; flex-direction: column;
+}
+.modale-testa {
+    background: var(--verde); color: var(--avorio);
+    padding: 20px 24px; display: flex; justify-content: space-between; gap: 15px;
+}
+.modale-testa h3 { margin: 4px 0; }
+.badge { display: inline-block; background: rgba(135, 184, 176, 0.3); color: var(--sabbia); padding: 2px 12px; border-radius: 20px; font-size: 0.8rem; margin: 0; }
+.chiudi { background: rgba(255, 255, 255, 0.15); color: white; border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; }
+.chiudi:hover { background: var(--terracotta); }
+.modale-corpo { padding: 24px; overflow-y: auto; }
+
+.galleria { position: relative; height: 280px; border-radius: 16px; overflow: hidden; margin-bottom: 20px; }
+.galleria img { height: 100%; object-fit: cover; }
+.freccia {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    width: 40px; height: 40px; border: none; border-radius: 50%;
+    background: rgba(56, 107, 80, 0.8); color: white; font-size: 1.5rem; cursor: pointer;
+}
+.freccia:hover { background: var(--terracotta); }
+.sinistra { left: 10px; }
+.destra { right: 10px; }
+
+.timeline { list-style: none; padding: 0 0 0 16px; border-left: 3px solid var(--terracotta); }
+.timeline li { margin-bottom: 12px; }
+.timeline strong { background: var(--terracotta); color: white; padding: 1px 10px; border-radius: 6px; font-size: 0.85rem; margin-right: 6px; }
+
+.info-due { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+.info-due div { background: rgba(135, 184, 176, 0.18); border: 1px solid rgba(135, 184, 176, 0.5); border-radius: 14px; padding: 14px; font-size: 0.9rem; }
+.info-due strong, .info-due span { display: block; }
+
+/* ---------- Telefono ---------- */
+@media (max-width: 800px) {
+    .griglia, .info-due { grid-template-columns: 1fr; }
+    h1 { font-size: 2rem; }
+    .manifesto { padding: 25px; }
+}

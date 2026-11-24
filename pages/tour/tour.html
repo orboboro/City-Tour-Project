@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Nostri Tour | Sentieri Partenopei</title>
+
+    <!-- Font: Fraunces (titoli) e Plus Jakarta Sans (testo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../../css/index.css">
+    <link rel="stylesheet" href="tour.css">
+</head>
+<body>
+
+    <!-- La navbar viene inserita da navbar.js -->
+    <header>
+        <div id="navbar-comune"></div>
+    </header>
+
+    <!-- Card dei tour (create da tour.js) -->
+    <main class="contenitore">
+        <h1>I nostri tour</h1>
+        <p class="intro">Cinque escursioni lente, guidate da studenti universitari, per scoprire Napoli senza fretta.</p>
+        <div id="tours-grid" class="griglia"></div>
+    </main>
+
+    <!-- Tabella riassuntiva -->
+    <section class="sezione-sabbia">
+        <div class="contenitore">
+            <h2>A colpo d'occhio: tempi e ritmi</h2>
+            <div class="tabella-box">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Itinerario</th>
+                            <th>Durata</th>
+                            <th>Ritmo consigliato</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="comparison-tbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="contenitore">
+        <div class="manifesto">
+            <h2>Perché scegliere un tour gestito da studenti?</h2>
+            <p>
+                Siamo studenti di Biologia Marina, Geologia, Pedagogia, Scienze Gastronomiche e Storia dell'Arte.
+                Ogni quota sostiene i progetti di ricerca giovanile, gli orti urbani e le botteghe dei quartieri che attraversiamo.
+            </p>
+            <ul>
+                <li>Piccoli gruppi (max 10-12 persone)</li>
+                <li>Nessun impatto acustico o ambientale</li>
+                <li>Economia circolare di quartiere</li>
+            </ul>
+            <button class="bottone" onclick="apriModale(0)">Chiedi agli studenti</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>Progetto universitario di turismo lento e a impatto zero a Napoli e nei Campi Flegrei.</p>
+        <p class="piccolo">© 2026 Sentieri Partenopei - Student Eco-Tours</p>
+    </footer>
+
+    <!-- Finestra con i dettagli del tour -->
+    <div id="tour-modal" class="modale nascosto">
+        <div class="modale-sfondo" onclick="chiudiModale()"></div>
+        <div class="modale-box">
+            <div class="modale-testa">
+                <div>
+                    <p id="modal-badge" class="badge"></p>
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-guide" class="piccolo"></p>
+                </div>
+                <button class="chiudi" onclick="chiudiModale()" aria-label="Chiudi">✕</button>
+            </div>
+
+            <div class="modale-corpo">
+                <div class="galleria">
+                    <img id="modal-img" src="" alt="">
+                    <button class="freccia sinistra" onclick="cambiaFoto(-1)" aria-label="Foto precedente">‹</button>
+                    <button class="freccia destra" onclick="cambiaFoto(1)" aria-label="Foto successiva">›</button>
+                </div>
+
+                <h4>Programma</h4>
+                <ul id="modal-timeline" class="timeline"></ul>
+
+                <div class="info-due">
+                    <div><strong>Partenza</strong><span id="modal-start"></span></div>
+                    <div><strong>Mobilità</strong><span id="modal-mobility"></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="tour.js"></script>
+    <script src="../navbar.js"></script>
+</body>
+</html>
