@@ -136,4 +136,6 @@ function traduciPagina(lingua) {
       }
     }
   });
+
+  document.dispatchEvent(new CustomEvent("sentieri:language-change", { detail: lingua }));
 }
