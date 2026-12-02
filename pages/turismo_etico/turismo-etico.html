@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consigli per un turismo etico | Sentieri Partenopei</title>
+    <meta name="description" content="Consigli per visitare Napoli rispettando l'ambiente, i quartieri e le tradizioni locali.">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="turismo-etico.css">
+</head>
+<body>
+    <header class="intestazione">
+        <div id="navbar-comune"></div>
+    </header>
+
+    <main>
+        <div class="introduzione">
+            <h1>Consigli per un turismo etico</h1>
+            <p>Scopri Napoli rispettando chi la abita, le sue tradizioni e i suoi luoghi. Parti da queste abitudini, prima di prenotare e durante il tour.</p>
+        </div>
+
+        <div class="guida">
+            <div class="schede-consigli">
+                <section class="scheda-consigli">
+                    <h2>Durante il tour</h2>
+                    <ul>
+                        <li><span>Nei vicoli lascia liberi ingressi e passaggi, mantieni basso il volume della voce e chiedi il permesso prima di fotografare le persone.</span></li>
+                        <li><span>Nelle chiese e nei siti storici segui le indicazioni su abbigliamento, fotografie e accesso. Chiedi alla guida di raccontarti il significato delle usanze locali.</span></li>
+                        <li><span>Porta una borraccia, riempila dove l'acqua è potabile e raccogli i tuoi rifiuti. Nelle aree verdi e costiere resta sui percorsi consentiti e lascia intatto ciò che trovi.</span></li>
+                    </ul>
+                </section>
+
+                <section class="scheda-consigli">
+                    <h2>Spostamenti sostenibili</h2>
+                    <ul>
+                        <li><span>Raggiungi il punto di ritrovo a piedi o con i mezzi pubblici. Verifica prima di partire orari, coincidenze e opzioni accessibili.</span></li>
+                        <li><span>Per i tragitti in bici, scegli piste ciclabili o strade a bassa percorrenza. Se lungo il percorso ci sono scalinate o salite, valuta un collegamento in funicolare.</span></li>
+                        <li><span>Raggruppa le tappe vicine nella stessa giornata e prenditi il tempo per esplorare il quartiere a piedi.</span></li>
+                    </ul>
+                </section>
+
+                <section class="scheda-consigli">
+                    <h2>Dove dormire e quali servizi scegliere</h2>
+                    <ul>
+                        <li><span>Scegli una struttura ricettiva autorizzata, ben collegata ai mezzi pubblici. Prima di prenotare, chiedi quali misure adotta per ridurre i consumi di acqua ed energia e gestire i rifiuti.</span></li>
+                        <li><span>Acquista da botteghe e artigiani del quartiere. Nei ristoranti e nei mercati chiedi quali prodotti sono locali e di stagione.</span></li>
+                        <li><span>Per le visite guidate, scegli realtà del territorio che organizzano piccoli gruppi e spiegano come collaborano con chi vive e lavora nel quartiere.</span></li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="azioni-guida">
+                <a class="link-tour" href="../tour/tour.html">Scopri i nostri tour</a>
+                <a class="link-home" href="../../index.html#consigli">Torna alla homepage</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="../navbar.js"></script>
+    <script>
+        document.addEventListener("sentieri:language-change", ({ detail: lingua }) => {
+            document.documentElement.lang = lingua;
+            document.title = `${document.querySelector("h1").textContent} | Sentieri Partenopei`;
+        });
+    </script>
+</body>
+</html>

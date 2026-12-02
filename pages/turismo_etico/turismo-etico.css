@@ -1,0 +1,119 @@
+:root {
+    --verde-natura: #386850;
+    --sabbia: #E8D6B4;
+    --terracotta: #D7794C;
+    --avorio: #FAF7F0;
+    --testo-scuro: #26352D;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--avorio);
+    color: var(--testo-scuro);
+    line-height: 1.6;
+}
+
+.intestazione {
+    background: var(--verde-natura);
+}
+
+.introduzione {
+    padding: clamp(2.5rem, 7vw, 5rem) 1.25rem;
+    background: var(--sabbia);
+    text-align: center;
+}
+
+.introduzione h1 {
+    margin: 0 0 1rem;
+    color: var(--verde-natura);
+    font-size: clamp(2.1rem, 5vw, 3.5rem);
+    line-height: 1.12;
+}
+
+.introduzione p {
+    max-width: 62ch;
+    margin: 0 auto;
+    font-size: 1.125rem;
+}
+
+.guida {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 5vw, 3.5rem) 1.25rem;
+}
+
+.schede-consigli {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 1.25rem;
+}
+
+.scheda-consigli {
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid var(--sabbia);
+    border-top: 4px solid var(--verde-natura);
+    border-radius: 0.75rem;
+}
+
+.scheda-consigli h2 {
+    margin: 0 0 1rem;
+    color: var(--verde-natura);
+    font-size: 1.4rem;
+    line-height: 1.25;
+}
+
+.scheda-consigli ul {
+    margin: 0;
+    padding-inline-start: 1.25rem;
+}
+
+.scheda-consigli li + li {
+    margin-top: 0.8rem;
+}
+
+.scheda-consigli li::marker {
+    color: var(--verde-natura);
+}
+
+.azioni-guida {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem 1.5rem;
+    margin-top: 2rem;
+}
+
+.link-tour {
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    background: var(--verde-natura);
+    color: var(--avorio);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.link-tour:hover {
+    background: var(--testo-scuro);
+}
+
+.link-home {
+    color: var(--verde-natura);
+    font-weight: 700;
+    text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.link-tour:focus-visible {
+    outline-color: var(--verde-natura);
+}

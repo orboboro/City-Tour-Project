@@ -91,6 +91,23 @@ const mappaTraduzioni = {
   "Sei giovane, curioso e vuoi contribuire a un modo diverso di vivere il turismo? Unisciti a noi e diventa parte del cambiamento.": "Are you young, curious, and want to contribute to a different way of experiencing tourism? Join us and become part of the change.",
   "Collabora con noi": "Collaborate with us",
 
+  // Pagina Turismo etico
+  "Consigli per un turismo etico": "Tips for ethical tourism",
+  "Scopri Napoli rispettando chi la abita, le sue tradizioni e i suoi luoghi. Parti da queste abitudini, prima di prenotare e durante il tour.": "Explore Naples while respecting its residents, traditions and places. Start with these habits when booking and during your tour.",
+  "Durante il tour": "During the tour",
+  "Nei vicoli lascia liberi ingressi e passaggi, mantieni basso il volume della voce e chiedi il permesso prima di fotografare le persone.": "In narrow streets, keep doorways and walkways clear, speak quietly and ask permission before photographing people.",
+  "Nelle chiese e nei siti storici segui le indicazioni su abbigliamento, fotografie e accesso. Chiedi alla guida di raccontarti il significato delle usanze locali.": "In churches and historic sites, follow guidance on clothing, photography and access. Ask your guide about the meaning behind local customs.",
+  "Porta una borraccia, riempila dove l'acqua è potabile e raccogli i tuoi rifiuti. Nelle aree verdi e costiere resta sui percorsi consentiti e lascia intatto ciò che trovi.": "Bring a refillable bottle, refill it where the water is safe to drink and take your litter with you. In parks and coastal areas, stay on permitted paths and leave what you find as it is.",
+  "Spostamenti sostenibili": "Getting around sustainably",
+  "Raggiungi il punto di ritrovo a piedi o con i mezzi pubblici. Verifica prima di partire orari, coincidenze e opzioni accessibili.": "Walk or take public transport to the meeting point. Before you set off, check timetables, connections and accessible options.",
+  "Per i tragitti in bici, scegli piste ciclabili o strade a bassa percorrenza. Se lungo il percorso ci sono scalinate o salite, valuta un collegamento in funicolare.": "When cycling, use bike lanes or quieter streets. If your route includes stairways or steep climbs, see whether you can take a funicular.",
+  "Raggruppa le tappe vicine nella stessa giornata e prenditi il tempo per esplorare il quartiere a piedi.": "Plan nearby stops for the same day and take time to explore the neighborhood on foot.",
+  "Dove dormire e quali servizi scegliere": "Where to stay and which services to choose",
+  "Scegli una struttura ricettiva autorizzata, ben collegata ai mezzi pubblici. Prima di prenotare, chiedi quali misure adotta per ridurre i consumi di acqua ed energia e gestire i rifiuti.": "Choose licensed accommodation with good public transport links. Before booking, ask how it reduces water and energy use and manages waste.",
+  "Acquista da botteghe e artigiani del quartiere. Nei ristoranti e nei mercati chiedi quali prodotti sono locali e di stagione.": "Buy from neighborhood shops and artisans. At restaurants and markets, ask which products are local and in season.",
+  "Per le visite guidate, scegli realtà del territorio che organizzano piccoli gruppi e spiegano come collaborano con chi vive e lavora nel quartiere.": "For guided visits, choose local operators that run small groups and explain how they work with people who live and work in the neighborhood.",
+  "Torna alla homepage": "Back to the homepage",
+
   // Pagina About Us
   "Chi siamo e la nostra Vision": "About Us & Our Vision",
   "Una comunità studentesca dell'Università Federico II che promuove un turismo lento, etico e sostenibile a Napoli.": "A student community from Federico II University promoting slow, ethical, and sustainable tourism in Naples.",
