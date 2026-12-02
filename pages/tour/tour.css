@@ -130,13 +130,29 @@ footer p { margin: 4px 0; }
 .timeline li { margin-bottom: 12px; }
 .timeline strong { background: var(--terracotta); color: white; padding: 1px 10px; border-radius: 6px; font-size: 0.85rem; margin-right: 6px; }
 
-.info-due { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
-.info-due div { background: rgba(135, 184, 176, 0.18); border: 1px solid rgba(135, 184, 176, 0.5); border-radius: 14px; padding: 14px; font-size: 0.9rem; }
-.info-due strong, .info-due span { display: block; }
+.opzioni-trasporto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 14px;
+    list-style: none;
+    margin: 12px 0 20px;
+    padding: 0;
+}
+.opzioni-trasporto li {
+    background: rgba(135, 184, 176, 0.18);
+    border: 1px solid rgba(135, 184, 176, 0.5);
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 0.9rem;
+}
+.opzioni-trasporto h5 { margin: 0 0 8px; font-size: 1rem; }
+.opzioni-trasporto dl, .opzioni-trasporto dd { margin: 0; }
+.opzioni-trasporto dt { font-weight: 700; }
+.opzioni-trasporto dd + dt { margin-top: 8px; }
 
 /* ---------- Telefono ---------- */
 @media (max-width: 800px) {
-    .griglia, .info-due { grid-template-columns: 1fr; }
+    .griglia { grid-template-columns: 1fr; }
     h1 { font-size: 2rem; }
     .manifesto { padding: 25px; }
 }

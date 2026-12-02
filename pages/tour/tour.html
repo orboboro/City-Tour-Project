@@ -29,13 +29,14 @@
     <!-- Tabella riassuntiva -->
     <section class="sezione-sabbia">
         <div class="contenitore">
-            <h2>A colpo d'occhio: tempi e ritmi</h2>
+            <h2>A colpo d'occhio: durata, trasporto e ritmo</h2>
             <div class="tabella-box">
                 <table>
                     <thead>
                         <tr>
                             <th>Itinerario</th>
                             <th>Durata</th>
+                            <th>Mezzo</th>
                             <th>Ritmo consigliato</th>
                             <th></th>
                         </tr>
@@ -56,7 +57,7 @@
             </p>
             <ul>
                 <li>Piccoli gruppi (max 10-12 persone)</li>
-                <li>Nessun impatto acustico o ambientale</li>
+                <li>Percorsi a piedi, in bici o a pagaia</li>
                 <li>Economia circolare di quartiere</li>
             </ul>
             <button class="bottone" onclick="apriModale(0)">Chiedi agli studenti</button>
@@ -64,7 +65,7 @@
     </section>
 
     <footer>
-        <p>Progetto universitario di turismo lento e a impatto zero a Napoli e nei Campi Flegrei.</p>
+        <p>Progetto universitario di turismo lento a Napoli e nei Campi Flegrei.</p>
         <p class="piccolo">© 2026 Sentieri Partenopei - Student Eco-Tours</p>
     </footer>
 
@@ -88,13 +89,15 @@
                     <button class="freccia destra" onclick="cambiaFoto(1)" aria-label="Foto successiva">›</button>
                 </div>
 
+                <p><strong>Punto di partenza</strong><br><span id="modal-start"></span></p>
+
+                <h4>Trasporto e preparazione</h4>
+                <p id="modal-transport-provider" hidden></p>
+                <p class="piccolo">Il consumo si riferisce ai mezzi usati durante il percorso guidato. Il viaggio per raggiungere il punto di partenza è escluso.</p>
+                <ul id="modal-transport" class="opzioni-trasporto"></ul>
+
                 <h4>Programma</h4>
                 <ul id="modal-timeline" class="timeline"></ul>
-
-                <div class="info-due">
-                    <div><strong>Partenza</strong><span id="modal-start"></span></div>
-                    <div><strong>Mobilità</strong><span id="modal-mobility"></span></div>
-                </div>
             </div>
         </div>
     </div>

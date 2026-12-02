@@ -1,14 +1,22 @@
 // ---------- DATI ----------
 // Ogni tour è un oggetto con le sue informazioni.
 // "foto" è la lista delle immagini; "programma" sono le fasi del tour.
+const nessunConsumo = "Nessun consumo di carburante o elettricità";
+const abbigliamentoBici = "Scarpe chiuse e abbigliamento comodo per pedalare sui sentieri.";
+
 const tours = [
     {
         numero: "01",
         titolo: "Tour Marittimo",
         sottotitolo: "Napoli Fuori Rotta",
         durata: "2,5 - 3 ore",
-        mobilita: "100% Kayak o SUP",
-        mobilitaCompleta: "100% kayak o SUP (zero rumore, zero emissioni).",
+        trasporti: [
+            {
+                mezzo: "Kayak o SUP a pagaia",
+                consumo: nessunConsumo,
+                abbigliamento: "Abbigliamento adatto a bagnarsi e un ricambio asciutto."
+            }
+        ],
         guida: "Studenti di Biologia Marina e Scienze Ambientali",
         partenza: "Spiaggetta delle Monache (Posillipo) o Riva Fiorita",
         descrizione: "Pagaiando in silenzio lungo il costone tufaceo di Posillipo, raggiungi grotte e calette inaccessibili da terra, lontano dalle spiagge affollate.",
@@ -25,10 +33,21 @@ const tours = [
         titolo: "Tour in Bici",
         sottotitolo: "Sulla Schiena dei Vulcani",
         durata: "3,5 - 4 ore",
-        mobilita: "Gravel, MTB o E-bike",
-        mobilitaCompleta: "Bicicletta (gravel/MTB o pedalata assistita) su ciclabili e sentieri battuti.",
+        trasporti: [
+            {
+                mezzo: "Bicicletta",
+                consumo: nessunConsumo,
+                abbigliamento: abbigliamentoBici
+            },
+            {
+                mezzo: "E-bike",
+                consumo: "Consumo elettrico da rilevare (Wh per persona per tour)",
+                abbigliamento: abbigliamentoBici
+            }
+        ],
+        fornituraTrasporto: "La comunità studentesca mette a disposizione sia la bicicletta sia l’e-bike.",
         guida: "Studenti di Geologia e Scienze Naturali",
-        partenza: "Stazione di Bagnoli (raggiungibile in metro/treno con la bici)",
+        partenza: "Stazione di Bagnoli (raggiungibile in metro o in treno)",
         descrizione: "Un giro tra crateri spenti, mulattiere e antiche strade romane dei Campi Flegrei, con soste per capire come funziona un vulcano.",
         ritmo: "2 ore di pedalata (15-20 km) e 1,5-2 ore di soste panoramiche e pausa ristoro all'Averno.",
         programma: [
@@ -42,8 +61,13 @@ const tours = [
         titolo: "Tour per Famiglie",
         sottotitolo: "I 414 Gradini delle Meraviglie",
         durata: "2 ore",
-        mobilita: "Solo a piedi",
-        mobilitaCompleta: "Esclusivamente a piedi, in aree pedonali e lontane dallo smog.",
+        trasporti: [
+            {
+                mezzo: "A piedi",
+                consumo: nessunConsumo,
+                abbigliamento: "Scarpe con buona aderenza per i 414 gradini in discesa."
+            }
+        ],
         guida: "Studenti di Pedagogia, Architettura e Beni Culturali",
         partenza: "San Martino / inizio della Pedamentina (Vomero)",
         descrizione: "Un'avventura urbana a misura di bambino tra scalinate, orti nascosti e il borgo del Petraio, dove le auto non entrano.",
@@ -59,8 +83,13 @@ const tours = [
         titolo: "Tour Gastronomico",
         sottotitolo: "Il Sapore dei Vicoli",
         durata: "3 ore",
-        mobilita: "Solo a piedi",
-        mobilitaCompleta: "Interamente a piedi (slow walking tour).",
+        trasporti: [
+            {
+                mezzo: "A piedi",
+                consumo: nessunConsumo,
+                abbigliamento: "Scarpe comode per passeggiare tra le tappe."
+            }
+        ],
         guida: "Studenti fuori sede appassionati di cultura gastronomica",
         partenza: "Porta San Gennaro (ingresso al Rione Sanità)",
         descrizione: "Lontano dalle pizzerie turistiche, scopri panifici storici, orti urbani e botteghe del Rione Sanità e dei Vergini.",
@@ -76,8 +105,13 @@ const tours = [
         titolo: "Tour Culturale",
         sottotitolo: "Il Gotico Nascosto",
         durata: "2,5 ore",
-        mobilita: "A piedi, impatto zero",
-        mobilitaCompleta: "A piedi a impatto zero nei vicoli del centro antico.",
+        trasporti: [
+            {
+                mezzo: "A piedi",
+                consumo: nessunConsumo,
+                abbigliamento: "Scarpe comode per la passeggiata e le visite."
+            }
+        ],
         guida: "Studenti di Storia dell'Arte e Conservazione dei Beni Culturali",
         partenza: "Piazza Calenda (Cippo a Forcella)",
         descrizione: "Chiostri, affreschi trecenteschi e chiese medievali nascoste nel tessuto popolare della città, raccontati senza tecnicismi.",
@@ -94,6 +128,10 @@ const tours = [
 let tourAperto = 0;
 let fotoAperta = 0;
 
+function riepilogoMezzi(tour) {
+    return tour.trasporti.map(opzione => opzione.mezzo).join(" / ");
+}
+
 // ---------- CARD ----------
 function mostraTour() {
     const griglia = document.getElementById("tours-grid");
@@ -109,7 +147,8 @@ function mostraTour() {
                 </div>
                 <div class="card-testo">
                     <h3>${t.titolo}: <em>${t.sottotitolo}</em></h3>
-                    <span class="mobilita">🌿 ${t.mobilita}</span>
+                    <span class="mobilita">${riepilogoMezzi(t)}</span>
+                    ${t.fornituraTrasporto ? `<p class="piccolo">${t.fornituraTrasporto}</p>` : ""}
                     <p>${t.descrizione}</p>
                     <div class="dettagli">
                         <p><strong>📍 Partenza:</strong> ${t.partenza}</p>
@@ -133,6 +172,7 @@ function mostraTabella() {
             <tr>
                 <td><strong>${t.numero}. ${t.titolo}</strong></td>
                 <td>⏱ ${t.durata}</td>
+                <td>${riepilogoMezzi(t)}</td>
                 <td>${t.ritmo}</td>
                 <td><button class="bottone bottone-piccolo" onclick="apriModale(${i})">Dettagli</button></td>
             </tr>`;
@@ -146,11 +186,24 @@ function apriModale(i) {
     tourAperto = i;
     fotoAperta = 0;
 
-    document.getElementById("modal-badge").textContent = t.durata + " • " + t.mobilita;
+    document.getElementById("modal-badge").textContent = t.durata + " • " + riepilogoMezzi(t);
     document.getElementById("modal-title").textContent = t.titolo + " (" + t.sottotitolo + ")";
     document.getElementById("modal-guide").textContent = "Guidato da: " + t.guida;
     document.getElementById("modal-start").textContent = t.partenza;
-    document.getElementById("modal-mobility").textContent = t.mobilitaCompleta;
+    const fornitura = document.getElementById("modal-transport-provider");
+    fornitura.textContent = t.fornituraTrasporto ?? "";
+    fornitura.hidden = !t.fornituraTrasporto;
+    document.getElementById("modal-transport").innerHTML = t.trasporti.map(opzione => `
+        <li>
+            <h5>${opzione.mezzo}</h5>
+            <dl>
+                <dt>Consumo energetico</dt>
+                <dd>${opzione.consumo}</dd>
+                <dt>Abbigliamento consigliato</dt>
+                <dd>${opzione.abbigliamento}</dd>
+            </dl>
+        </li>
+    `).join("");
 
     let fasi = "";
     for (let k = 0; k < t.programma.length; k++) {
