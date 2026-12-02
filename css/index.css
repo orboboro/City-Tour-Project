@@ -314,6 +314,10 @@ header nav ul li a:hover {
     color: var(--primary-color);
 }
 
+/* =========================================
+   MAPPA
+========================================= */
+
 #mappa {
     width: 100%;
      max-width: 800px;
@@ -323,7 +327,114 @@ header nav ul li a:hover {
 #titolo-tour {
     color: var(--colore-tour, black);
     line-height: 1.2;
+}
+
+/* =========================================
+   FORM DI PRENOTAZIONE
+========================================= */
+
+/* ===== FORM DI PRENOTAZIONE ===== */
+#form-prenotazione {
+  background-color: var(--white);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(56, 104, 80, 0.1);
+  border: 1px solid var(--sand-color);
+
+  /* Centrato: larghezza massima + margini laterali automatici */
+  width: 100%;
+  max-width: 600px;
+  box-sizing: border-box;
+  margin: 2rem auto 3rem;
+}
+
+#form-prenotazione h3 {
+  color: var(--primary-color);
+  margin: 0 0 1.5rem;
+  padding-bottom: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--sand-color);
+}
+
+#form-prenotazione label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  color: var(--text-color);
+}
+
+/* Campi di testo, email, numeri e menu a tendina */
+#form-prenotazione input[type="text"],
+#form-prenotazione input[type="email"],
+#form-prenotazione input[type="number"],
+#form-prenotazione select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem;
+  margin-bottom: 1.2rem;
+  background-color: var(--background-color);
+  border: 1px solid var(--sand-color);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-color);
+}
+
+#form-prenotazione input:focus,
+#form-prenotazione select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(135, 184, 176, 0.3);   /* --secondary-color con trasparenza */
+}
+
+/* Bottone "Conferma prenotazione" */
+#form-prenotazione button[type="submit"] {
+  background-color: var(--accent-color);
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.5rem;
+  transition: filter 0.2s;
+}
+
+#form-prenotazione button[type="submit"]:hover {
+  filter: brightness(0.9);   /* scurisce un po' il colore accent */
+}
+
+/* Bottone "Annulla": più discreto */
+#form-prenotazione button[type="button"] {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.8rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+#form-prenotazione button[type="button"]:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+/* Su schermi piccoli riduce il padding */
+@media (max-width: 600px) {
+  #form-prenotazione {
+    padding: 1.5rem;
   }
+}
 
 /* =========================================
    8. TURISMO ETICO

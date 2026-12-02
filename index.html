@@ -146,8 +146,48 @@
                 <button id="indietro" class="btn" style="display: none;">← Tutti i tour</button>
                 <br><br>
                 <h3 id="titolo-tour"></h3>
+                <button id="prenota" class="btn" style="display: none;">Prenota</button>
+                <br><br>
             </div>
             <div id="mappa" style="height: 500px; width: 800px"></div>
+
+            <!--Form di renotazione inizialmente inattivo-->
+
+            <form id="form-prenotazione" style="display: none;">
+                <h3 id="form-titolo"></h3>
+
+                <label for="pren-nome">Nome</label>
+                <input type="text" id="pren-nome" name="nome" required>
+
+                <label for="pren-cognome">Cognome</label>
+                <input type="text" id="pren-cognome" name="cognome" required>
+
+                <label for="pren-lingua">Lingua del tour</label>
+                <select id="pren-lingua" name="lingua" required>
+                    <option value="">-- Scegli una lingua --</option>
+                    <option value="italiano">Italiano</option>
+                    <option value="inglese">Inglese</option>
+                    <option value="francese">Francese</option>
+                    <option value="tedesco">Tedesco</option>
+                    <option value="spagnolo">Spagnolo</option>
+                    <option value="portoghese">Portoghese</option>
+                    <option value="giapponese">Giapponese</option>
+                    <option value="cinese">Cinese</option>
+                </select>
+
+                <label for="pren-email">Email</label>
+                <input type="email" id="pren-email" name="email" required>
+
+                <label for="pren-posti">Numero di posti (max 5)</label>
+                <input type="number" id="pren-posti" name="posti" min="1" max="5" value="1" required>
+
+                <label for="pren-offerta">Offerta libera (€)</label>
+                <input type="number" id="pren-offerta" name="offerta" min="0" step="1" value="5" required>
+
+                <button type="submit" class="btn">Conferma prenotazione</button>
+                <button type="button" id="annulla-prenotazione" class="btn">Annulla</button>
+            </form>
+
             <script src="map/tours.js"></script>
             <script src="map/map_dynamics.js"></script>
 
