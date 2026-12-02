@@ -116,6 +116,7 @@ function mostraTour() {
                         <p><strong>🎓 Guida:</strong> ${t.guida}</p>
                     </div>
                     <button class="bottone" onclick="apriModale(${i})">Scopri il programma</button>
+                    <button class="bottone" onclick="apriPrenotazione('${t.titolo}')">Prenota</button>
                 </div>
             </article>`;
     }
