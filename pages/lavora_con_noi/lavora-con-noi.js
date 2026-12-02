@@ -2,45 +2,46 @@
 const percorsiNapoli = [
   {
     id: "Tour-Marittimo",
-    titolo: "Tour Marittimo",
-    immagine: "../../assets/img/centro-storico.jpg",
-    ruolo: "Guiderai un'escursione a impatto zero in kayak o SUP dalla Spiaggetta delle Monache alla Baia di Trentaremi, esplorando grotte marine e conducendo attività di citizen science.",
-    competenze: "Studenti di biologia marina o scienze ambientali, acquaticità e dimestichezza con kayak o SUP.",
-    impegno: "2,5 - 3 ore (30 min briefing, 1,5 ore pagaiata, 45 min snorkeling e monitoraggio)"
+    titolo: "Tour Marittimo - Napoli Fuori Grotta",
+    immagine: "../tour/tour_imgs/Baia_Trentaremi.jpg",
+    ruolo: "Pagaiando in silenzio lungo il costone tufaceo di Posillipo (da Spiaggetta delle Monache o Riva Fiorita), guiderai il gruppo verso grotte, peschiere romane e calette inaccessibili da terra.",
+    competenze: "Studenti di Biologia Marina e Scienze Ambientali (100% kayak o SUP).",
+    impegno: "2,5 - 3 ore (30 min di briefing, 1,5 ore di pagaiata, 30-45 min di bagno e citizen science)"
   },
   {
     id: "tour-bici",
-    titolo: "Tour in Bici",
-    immagine: "../../assets/img/quartieri-spagnoli.jpg",
-    ruolo: "Condurrai un itinerario ciclo-naturalistico dalla Stazione di Bagnoli tra il Cratere degli Astroni, Monte Nuovo e il Lago d'Averno, spiegando il bradisismo e la storia vulcanica.",
-    competenze: "Studenti di geologia o scienze naturali, abitudine ai sentieri sterrati in bici e approccio conviviale.",
-    impegno: "3,5 - 4 ore (2 ore pedalata di 15-20 km + soste panoramiche e racconti)"
+    titolo: "Tour in Bici - Sulla Schiena dei Vulcani",
+    immagine: "../tour/tour_imgs/averno.jpg",
+    ruolo: "Dalla Stazione di Bagnoli condurrai un giro tra crateri spenti (Astroni e Monte Nuovo), mulattiere e antiche strade romane dei Campi Flegrei, spiegando come funziona un vulcano.",
+    competenze: "Studenti di Geologia e Scienze Naturali (Gravel, MTB o E-bike).",
+    impegno: "3,5 - 4 ore (2 ore di pedalata su 15-20 km e 1,5-2 ore di soste panoramiche e pausa ristoro all'Averno)"
   },
   {
     id: "tour-famiglie",
-    titolo: "Tour per Famiglie",
-    immagine: "../../assets/img/napoli-esoterica.jpg",
-    ruolo: "Accompagnerai famiglie lungo i 414 gradini della Pedamentina e nel Borgo del Petraio, trasformando la passeggiata in una fiaba urbana con giochi didattici e cacce al dettaglio.",
-    competenze: "Studenti di pedagogia, architettura o beni culturali con attitudine all'animazione per bambini.",
-    impegno: "2 ore (1 ora camminata lenta in discesa + 1 ora giochi didattici e merenda)"
+    titolo: "Tour per Famiglie - I 414 Gradini delle Meraviglie",
+    immagine: "../tour/tour_imgs/pedamentina.jpg",
+    ruolo: "Da San Martino lungo i 414 gradini della Pedamentina e nel borgo pedonale del Petraio, guiderai un'avventura urbana a misura di bambino tra orti nascosti e cacce al dettaglio.",
+    competenze: "Studenti di Pedagogia, Architettura e Beni Culturali (solo a piedi in aree pedonali).",
+    impegno: "2 ore (1 ora di discesa lenta con soste nei giardini e 1 ora di giochi didattici e merenda)"
   },
   {
     id: "tour-gastronomico",
-    titolo: "Tour Gastronomico",
-    immagine: "../../assets/img/lungomare-castelli.jpg",
-    ruolo: "Guiderai uno slow walking tour da Porta San Gennaro tra i vicoli del Rione Sanità e dei Vergini, visitando panifici storici, orti urbani comunitari e botteghe antispreco.",
-    competenze: "Studenti fuori sede o locali appassionati di cultura gastronomica, consumo consapevole ed economia circolare.",
-    impegno: "3 ore (1,5 ore passeggiata nei vicoli + 1,5 ore in 4-5 tappe di assaggio)"
+    titolo: "Tour Gastronomico - Il Sapore dei Vicoli",
+    immagine: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80",
+    ruolo: "Da Porta San Gennaro guiderai i visitatori lontano dalle pizzerie turistiche, alla scoperta di panifici storici, orti urbani comunitari e botteghe del Rione Sanità e dei Vergini.",
+    competenze: "Studenti fuori sede appassionati di cultura gastronomica e consumo antispreco (slow walking tour).",
+    impegno: "3 ore (1,5 ore di passeggiata tra i vicoli e 1,5 ore di 4-5 micro-tappe di assaggio)"
   },
   {
     id: "tour-culturale",
-    titolo: "Tour Culturale",
-    immagine: "../../assets/img/vomero-liberty.jpg",
-    ruolo: "Svelerai i tesori gotici e medievali nascosti da Piazza Calenda tra Forcella e il Lavinaio (Donnaregina Vecchia, San Pietro ad Aram, Sant'Eligio) senza tecnicismi accademici.",
-    competenze: "Studenti di storia dell'arte o conservazione dei beni culturali con ottime doti narrative.",
-    impegno: "2,5 ore (1 ora spostamento a piedi + 1,5 ore visite interne a chiese e chiostri)"
+    titolo: "Tour Culturale - Il Gotico Nascosto",
+    immagine: "../tour/tour_imgs/Santa_Maria_Donnaregina.jpg",
+    ruolo: "Partendo da Piazza Calenda (Forcella), svelerai chiostri, affreschi trecenteschi (Donnaregina Vecchia, Sant'Eligio) e chiese medievali nascoste nel tessuto popolare senza tecnicismi.",
+    competenze: "Studenti di Storia dell'Arte e Conservazione dei Beni Culturali (a piedi, impatto zero).",
+    impegno: "2,5 ore (1 ora di spostamenti a piedi e 1,5 ore di visite interne e racconti storici)"
   }
 ];
+
 
 // 2. Funzione che genera le 5 card e le 5 checkbox nella pagina
 function inizializzaPagina() {
