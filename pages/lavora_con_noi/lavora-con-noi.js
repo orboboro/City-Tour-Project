@@ -77,6 +77,12 @@ function inizializzaPagina() {
     `;
     contenitoreCheckbox.appendChild(labelCheckbox);
   });
+
+  // Se l'utente ha già impostato l'inglese, traduce subito le card appena generate
+  if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+    traduciPagina("en");
+  }
+
 }
 
 // 3. Funzione collegata al pulsante della card: seleziona la checkbox e scorre al form

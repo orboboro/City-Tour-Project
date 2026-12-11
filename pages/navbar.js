@@ -119,7 +119,7 @@ const mappaTraduzioni = {
   "Tour Marittimo - Napoli Fuori Grotta": "Maritime Tour - Naples Off the Beaten Path",
    "Pagaiando in silenzio lungo il costone tufaceo di Posillipo (da Spiaggetta delle Monache o Riva Fiorita), guiderai il gruppo verso grotte, peschiere romane e calette inaccessibili da terra." : "Paddling in silence along the tufaceous coast of Posillipo (from Spiaggetta delle Monache or Riva Fiorita), you will guide the group towards caves, Roman fishponds, and coves inaccessible from land.",
    "Competenze utili: Studenti di Biologia Marina e Scienze Ambientali (100% kayak o SUP)." : "Useful skills: Students of Marine Biology and Environmental Sciences (100% kayak or SUP).",
-  "mpegno richiesto: 2,5 - 3 ore (30 min di briefing, 1,5 ore di pagaiata, 30-45 min di bagno e citizen science)": "Required commitment: 2.5 - 3 hours (30 min briefing, 1.5 hours of paddling, 30-45 min of swimming and citizen science)",
+  "Impegno richiesto: 2,5 - 3 ore (30 min di briefing, 1,5 ore di pagaiata, 30-45 min di bagno e citizen science)": "Required commitment: 2.5 - 3 hours (30 min briefing, 1.5 hours of paddling, 30-45 min of swimming and citizen science)",
   "Tour in Bici - Sulla Schiena dei Vulcani": "Bike Tour - On the Back of the Volcanoes",
   "Dalla Stazione di Bagnoli condurrai un giro tra crateri spenti (Astroni e Monte Nuovo), mulattiere e antiche strade romane dei Campi Flegrei, spiegando come funziona un vulcano.": "From Bagnoli Station, you will lead a tour through extinct craters (Astroni and Monte Nuovo), mulattiere, and ancient Roman roads of the Campi Flegrei, explaining how a volcano works.",
   "Competenze utili: Studenti di Geologia e Scienze Naturali (Gravel, MTB o E-bike).": "Useful skills: Students of Geology and Natural Sciences (Gravel, MTB, or E-bike).",
@@ -134,7 +134,7 @@ const mappaTraduzioni = {
   "Impegno richiesto: 3 ore (1,5 ore di passeggiata tra i vicoli e 1,5 ore di 4-5 micro-tappe di assaggio)": "Required commitment: 3 hours (1.5 hours of walking through the alleys and 1.5 hours of 4-5 micro-tasting stops)",
   "Tour Culturale - Il Gotico Nascosto": "Cultural Tour - The Hidden Gothic",
   "Partendo da Piazza Calenda (Forcella), svelerai chiostri, affreschi trecenteschi (Donnaregina Vecchia, Sant'Eligio) e chiese medievali nascoste nel tessuto popolare senza tecnicismi.": "Starting from Piazza Calenda (Forcella), you will reveal cloisters, 14th-century frescoes (Donnaregina Vecchia, Sant'Eligio), and medieval churches hidden in the popular fabric without technicalities.",
-  "Competenze utili: Studenti di Storia dell'Arte e Beni Culturali (solo a piedi in aree pedonali).": "Useful skills: Students of Art History and Cultural Heritage (on foot only in pedestrian areas).",
+  "Competenze utili: Studenti di Storia dell'Arte e Conservazione dei Beni Culturali (a piedi, impatto zero).": "Useful skills: Students of Art History and Cultural Heritage Conservation (on foot, zero impact).",
   "Impegno richiesto: 2,5 ore (1 ora di spostamenti a piedi e 1,5 ore di visite interne e racconti storici)": "Required commitment: 2.5 hours (1 hour of walking transfers and 1.5 hours of internal visits and historical narratives)",
   "Candidatura spontanea": "Spontaneous Application",
   "Compila i tuoi dati, raccontaci le tue esperienze e seleziona i tour per cui vorresti candidarti.": "Fill in your details, tell us about your experiences, and select the tours you would like to apply for.",
@@ -162,6 +162,7 @@ const mappaTraduzioni = {
   "Tour per Famiglie": "Family Tour",
   "Tour Gastronomico": "Food Tour",
   "Tour Culturale": "Cultural Tour",
+  "Raccontaci se hai già fatto da guida, animazione, teatro, volontariato o perché ti piacerebbe partecipare...": "Tell us about your experience as a guide, animator, actor, volunteer, or why you would like to participate...",
 
   //pagina our_tours
   " i nostri tour" : "our tours" ,
@@ -224,14 +225,35 @@ function traduciPagina(lingua) {
     ? mappaTraduzioni
     : Object.fromEntries(Object.entries(mappaTraduzioni).map(([it, en]) => [en, it]));
 
+  // 1. Traduce i testi visibili
   const elementiTesto = document.querySelectorAll("a, h1, h2, h3, p, button, label, span");
   elementiTesto.forEach((el) => {
-    if (el.children.length === 0) {
-      // Normalizza gli spazi e gli a capo dell'HTML per far combaciare i paragrafi su più righe
-      const testoPulito = el.textContent.replace(/\s+/g, " ").trim();
-      if (dizionarioAttivo[testoPulito]) {
+    const testoPulito = el.textContent.replace(/\s+/g, " ").trim();
+
+    if (dizionarioAttivo[testoPulito]) {
+      if (el.children.length === 0) {
         el.textContent = dizionarioAttivo[testoPulito];
+      } else if (el.tagName === "P" && el.children.length === 1 && el.children[0].tagName === "STRONG") {
+        const traduzione = dizionarioAttivo[testoPulito];
+        const indiceDuePunti = traduzione.indexOf(":");
+        
+        if (indiceDuePunti !== -1) {
+          const etichetta = traduzione.slice(0, indiceDuePunti + 1);
+          const descrizione = traduzione.slice(indiceDuePunti + 1);
+          el.innerHTML = `<strong>${etichetta}</strong>${descrizione}`;
+        } else {
+          el.textContent = traduzione;
+        }
       }
     }
   });
+
+  // 2. Traduce i placeholder dei campi del form
+  document.querySelectorAll("input[placeholder], textarea[placeholder]").forEach((campo) => {
+    const phPulito = campo.placeholder.replace(/\s+/g, " ").trim();
+    if (dizionarioAttivo[phPulito]) {
+      campo.placeholder = dizionarioAttivo[phPulito];
+    }
+  });
 }
+
