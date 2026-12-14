@@ -68,6 +68,7 @@ const mappaTraduzioni = {
 
   // Home Page (index.html)
   "Napoli non si visita. Si vive.": "Naples is not just visited. It is lived.",
+  "Scopri di più su di noi": "Learn more about us",
   "Scopri la città attraverso esperienze autentiche, sostenibili e a contatto con le persone che la abitano.": "Discover the city through authentic, sustainable experiences in contact with the people who live there.",
   "Scopri i nostri tour": "Discover our tours",
   "Siamo una comunità di giovani e studenti dell'Università Federico II di Napoli, uniti dalla volontà di promuovere un modo diverso di vivere e scoprire la città.": "We are a community of young people and students from the Federico II University of Naples, united by the desire to promote a different way of living and discovering the city.",
