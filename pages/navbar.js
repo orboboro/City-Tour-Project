@@ -59,8 +59,8 @@ const mappaTraduzioni = {
   // Navbar e Footer comuni
   "I nostri tour": "Our Tours",
   "Chi siamo": "About Us",
-  "I nostri valori": "Our Values",
-  "Turismo etico": "Ethical Tourism",
+  "Social": "Social",
+  "Recensioni": "Reviews",
   "Lavora con noi": "Work With Us",
   "Un modo diverso di scoprire Napoli.": "A different way to discover Naples.",
   "Il progetto è gratuito. Le donazioni alle guide sono gradite.": "The project is free. Donations to our guides are appreciated.",
@@ -505,4 +505,38 @@ function traduciPagina(lingua) {
     }
   });
 }
+
+// Rimpicciolisce la navbar e il logo della Home Page gradualmente allo scroll
+window.addEventListener("scroll", function () {
+  const headerHome = document.querySelector("body > header");
+  if (!headerHome) return;
+
+  const navHome = headerHome.querySelector("nav");
+  const logoImg = headerHome.querySelector(".logo img");
+  if (!navHome || !logoImg) return;
+
+  // Distanza di scorrimento entro cui avviene la riduzione completa (es. 250px)
+  const maxScroll = 250;
+  // Calcola una percentuale progressiva da 0 (in cima) a 1 (oltre 250px)
+  const progresso = Math.min(window.scrollY / maxScroll, 1);
+
+  // Calcola i valori intermedi:
+  // Larghezza logo: da 250px a 130px
+  const nuovaLarghezza = 250 - (120 * progresso);
+  // Padding verticale nav: da 15px a 6px
+  const nuovoPadding = 15 - (9 * progresso);
+  // Altezza minima nav: da 80px a 55px
+  const nuovaAltezzaMin = 80 - (25 * progresso);
+
+  logoImg.style.width = `${nuovaLarghezza}px`;
+  navHome.style.paddingTop = `${nuovoPadding}px`;
+  navHome.style.paddingBottom = `${nuovoPadding}px`;
+  navHome.style.minHeight = `${nuovaAltezzaMin}px`;
+
+  if (progresso > 0.1) {
+    headerHome.style.boxShadow = "0 4px 14px rgba(0, 0, 0, 0.2)";
+  } else {
+    headerHome.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.08)";
+  }
+});
 

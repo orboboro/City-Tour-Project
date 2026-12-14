@@ -1,4 +1,14 @@
 /* Stile condiviso per la Navbar di tutte le pagine secondarie */
+/* Fissa il contenitore della navbar in cima durante lo scorrimento */
+#navbar-comune {
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Assicura che la navbar resti sempre sopra a card, mappe e foto */
+  background-color: #386B50; /* Mantiene lo sfondo verde pieno mentre scorri */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 100%;
+}
+
 .navbar-hero {
   max-width: 1200px;
   margin: 0 auto;

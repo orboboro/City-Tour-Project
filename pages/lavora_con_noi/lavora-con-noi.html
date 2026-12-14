@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,15 +9,18 @@
   <link rel="stylesheet" href="../navbar.css">
   <link rel="stylesheet" href="lavora-con-noi.css">
 </head>
+
 <body>
 
+  <!-- La navbar e il pulsante lingua vengono caricati qui in automatico da navbar.js -->
+  <div id="navbar-comune"></div>
+
   <header class="hero">
-    <!-- La navbar e il pulsante lingua vengono caricati qui in automatico da navbar.js -->
-    <div id="navbar-comune"></div>
 
     <div class="hero-contenuto">
       <h1>Diventa guida dei nostri percorsi a Napoli</h1>
-      <p>Sei uno studente appassionato di arte, storia o cultura urbana? Scopri cosa significa guidare un tour con noi e invia la tua candidatura.</p>
+      <p>Sei uno studente appassionato di arte, storia o cultura urbana? Scopri cosa significa guidare un tour con noi e
+        invia la tua candidatura.</p>
     </div>
   </header>
 
@@ -24,8 +28,9 @@
     <!-- USER STORY 1: Presentazione dei 5 tour e del ruolo -->
     <section id="presentazione-tour">
       <h2>I nostri 5 percorsi: scopri il tuo ruolo</h2>
-      <p class="sottotitolo">Leggi le caratteristiche di ogni itinerario per capire quale si adatta meglio alle tue passioni e alle tue competenze.</p>
-      
+      <p class="sottotitolo">Leggi le caratteristiche di ogni itinerario per capire quale si adatta meglio alle tue
+        passioni e alle tue competenze.</p>
+
       <!-- Contenitore riempito dinamicamente da JavaScript -->
       <div id="griglia-tour" class="griglia-tour"></div>
     </section>
@@ -33,7 +38,8 @@
     <!-- USER STORY 2: Form di candidatura spontanea -->
     <section id="sezione-candidatura" class="box-form">
       <h2>Candidatura spontanea</h2>
-      <p class="sottotitolo">Compila i tuoi dati, raccontaci le tue esperienze e seleziona i tour per cui vorresti candidarti.</p>
+      <p class="sottotitolo">Compila i tuoi dati, raccontaci le tue esperienze e seleziona i tour per cui vorresti
+        candidarti.</p>
 
       <form id="form-candidatura">
         <div class="gruppo-campi">
@@ -82,7 +88,9 @@
           </div>
           <div class="campo">
             <label for="esperienze">Esperienze passate, volontariato o passioni *</label>
-            <textarea id="esperienze" rows="4" placeholder="Raccontaci se hai già fatto da guida, animazione, teatro, volontariato o perché ti piacerebbe partecipare..." required></textarea>
+            <textarea id="esperienze" rows="4"
+              placeholder="Raccontaci se hai già fatto da guida, animazione, teatro, volontariato o perché ti piacerebbe partecipare..."
+              required></textarea>
           </div>
         </div>
 
@@ -98,4 +106,5 @@
   <script src="../navbar.js"></script>
   <script src="lavora-con-noi.js"></script>
 </body>
+
 </html>
