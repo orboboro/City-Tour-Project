@@ -19,10 +19,30 @@
         <div id="navbar-comune"></div>
     </header>
 
+    <!-- Sezione iniziale con foto grande -->
+    <section class="hero">
+        <div class="hero-testo">
+            <h1>Scopri Napoli senza fretta</h1>
+            <p>Escursioni lente e a impatto zero, guidate da studenti universitari.</p>
+            <a href="#tour" class="bottone hero-bottone">I nostri tour</a>
+        </div>
+    </section>
+
     <!-- Card dei tour (create da tour.js) -->
-    <main class="contenitore">
-        <h1>I nostri tour</h1>
-        <p class="intro">Cinque escursioni lente, guidate da studenti universitari, per scoprire Napoli senza fretta.</p>
+    <main class="contenitore" id="tour">
+        <h2>I nostri tour</h2>
+        <p class="intro">Cinque escursioni lente, guidate da studenti universitari, per scoprire Napoli in ogni sua sfumatura.</p>
+        <!-- Barra dei filtri -->
+        <div class="filtri" role="group" aria-label="Filtra i tour">
+            <button class="filtro attivo" aria-pressed="true" onclick="filtra('tutti', this)">Tutti</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('mare', this)">🌊 Mare</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('bici', this)">🚲 Bici</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('piedi', this)">🥾 A piedi</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('famiglie', this)">👨‍👩‍👧 Famiglie</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('gastronomia', this)">🍝 Gastronomia</button>
+            <button class="filtro" aria-pressed="false" onclick="filtra('cultura', this)">🏛 Cultura</button>
+        </div>
+
         <div id="tours-grid" class="griglia"></div>
 
         <form id="form-prenotazione" style="display: none;">
@@ -94,7 +114,7 @@
                 <li>Nessun impatto acustico o ambientale</li>
                 <li>Economia circolare di quartiere</li>
             </ul>
-            <button class="bottone" onclick="apriModale(0)">Chiedi agli studenti</button>
+            <button class="bottone" onclick="window.open('https://www.youtube.com/watch?v=BbeeuzU5Qc8', '_blank', 'noopener,noreferrer')">Chiedi agli studenti</button>
         </div>
     </section>
 
@@ -122,6 +142,14 @@
                     <button class="freccia sinistra" onclick="cambiaFoto(-1)" aria-label="Foto precedente">‹</button>
                     <button class="freccia destra" onclick="cambiaFoto(1)" aria-label="Foto successiva">›</button>
                 </div>
+
+                <p id="modal-intro" class="modale-intro"></p>
+
+                <h4>I luoghi nascosti</h4>
+                <p id="modal-luoghi"></p>
+
+                <h4>Attività</h4>
+                <p id="modal-attivita"></p>
 
                 <h4>Programma</h4>
                 <ul id="modal-timeline" class="timeline"></ul>
