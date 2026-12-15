@@ -101,10 +101,15 @@ function creaCard(recensione) {
 function mostra(lista, contenitore) {
     if (lista.length === 0) {
         contenitore.innerHTML = "<p>Nessuna recensione trovata per questo filtro.</p>";
-        return;
+    } else {
+        contenitore.innerHTML = lista.map(creaCard).join("");
     }
-    contenitore.innerHTML = lista.map(creaCard).join("");
+
+    if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+        traduciPagina("en");
+    }
 }
+
 
 
 /* =========================================
@@ -151,7 +156,9 @@ function applicaFiltro(nomeFiltro) {
 function aggiornaBacheca(nomeFiltro) {
     const risultati = applicaFiltro(nomeFiltro);
     mostra(risultati, filteredBoard);
-    resultsCount.textContent = "Recensioni trovate: " + risultati.length;
+    
+    const isInglese = localStorage.getItem("linguaSentieri") === "en";
+    resultsCount.textContent = (isInglese ? "Reviews found: " : "Recensioni trovate: ") + risultati.length;
 }
 
 // Al clic su un pulsante: evidenzialo e aggiorna la bacheca
@@ -177,9 +184,32 @@ const form = document.getElementById("review-form");
 const messaggio = document.getElementById("form-message");
 
 form.addEventListener("submit", function (evento) {
-    evento.preventDefault();   // blocca il ricaricamento della pagina
+    evento.preventDefault();
 
     const nome = document.getElementById("nome").value;
-    messaggio.textContent = "Grazie " + nome + "! La tua recensione è stata inviata.";
-    form.reset();              // svuota i campi
+    const isInglese = localStorage.getItem("linguaSentieri") === "en";
+    
+    messaggio.textContent = isInglese 
+        ? "Thank you " + nome + "! Your review has been submitted."
+        : "Grazie " + nome + "! La tua recensione è stata inviata.";
+        
+    form.reset();
 });
+
+// Funzione chiamata da navbar.js quando si preme EN / IT
+function aggiornaPaginaRecensioni() {
+    // Rigenera le 3 migliori
+    mostra(migliori3, topBoard);
+    
+    // Rigenera la bacheca filtrata e il contatore
+    const filtroAttivo = document.querySelector(".filter-btn.active");
+    aggiornaBacheca(filtroAttivo ? filtroAttivo.dataset.filter : "tutte");
+}
+
+// Controlla all'avvio se la pagina deve partire già in inglese
+document.addEventListener("DOMContentLoaded", function () {
+    if (localStorage.getItem("linguaSentieri") === "en") {
+        aggiornaPaginaRecensioni();
+    }
+});
+
