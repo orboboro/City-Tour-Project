@@ -11,14 +11,14 @@ const recensioni = [
         tour: "Tour Gastronomico",
         voto: 5,
         testo: "Un'esperienza indimenticabile! La guida ci ha portati in friggitorie e pizzerie che da soli non avremmo mai trovato. Ogni assaggio era accompagnato da storie e curiosità sulla tradizione napoletana. Consigliatissimo a chi vuole mangiare davvero come un napoletano.",
-        foto: ["assets/images/recensioni/giulia1.jpg", "assets/images/recensioni/giulia2.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_gastronomico.jpg", "../../assets/images/recensioni/foto_recensione_tour_gastronomico_2.jpeg"]
     },
     {
         nome: "Marco T.",
         tour: "Tour Marittimo",
         voto: 5,
         testo: "Giornata splendida lungo la costa. Il panorama sul Vesuvio dal mare è mozzafiato e l'equipaggio è stato gentilissimo e preparato. Ottima organizzazione dall'inizio alla fine.",
-        foto: ["assets/images/recensioni/marco1.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_marittimo.jpg"]
     },
     {
         nome: "Sophie L.",
@@ -32,7 +32,7 @@ const recensioni = [
         tour: "Tour in Bici",
         voto: 4,
         testo: "Bel modo di scoprire la città, con tappe ben scelte. Unica pecca: qualche tratto di traffico intenso, ma la guida è stata sempre attenta alla sicurezza.",
-        foto: ["assets/images/recensioni/luca1.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_bici.jpeg"]
     },
     {
         nome: "Famiglia Esposito",
