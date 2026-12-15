@@ -282,6 +282,31 @@ const mappaTraduzioni = {
   // === TESTI HTML PAGINA TOUR (tour.html) ===
   "Cinque escursioni lente, guidate da studenti universitari, per scoprire Napoli senza fretta.": "Five slow excursions, led by university students, to discover Naples without rushing.",
 
+  // Hero, filtri e testi aggiunti alla pagina tour
+  "Scopri Napoli senza fretta": "Discover Naples without rushing",
+  "Escursioni lente e a impatto zero, guidate da studenti universitari.": "Slow, zero-impact excursions led by university students.",
+  "Cinque escursioni lente, guidate da studenti universitari, per scoprire Napoli in ogni sua sfumatura.": "Five slow excursions, led by university students, to discover Naples in all its shades.",
+  "Tutti": "All tours",
+  "🌊 Mare": "🌊 Sea",
+  "🚲 Bici": "🚲 Bike",
+  "🥾 A piedi": "🥾 On foot",
+  "👨‍👩‍👧 Famiglie": "👨‍👩‍👧 Families",
+  "🍝 Gastronomia": "🍝 Food",
+  "🏛 Cultura": "🏛 Culture",
+  "Vedi il programma completo →": "See the full program →",
+  "Nascondi il programma": "Hide the program",
+  "01. Napoli Fuori Rotta": "01. Off-the-Beaten-Path Naples",
+  "02. Sulla Schiena dei Vulcani": "02. On the Back of Volcanoes",
+  "03. I 414 Gradini delle Meraviglie": "03. The 414 Steps of Wonders",
+  "04. Il Sapore dei Vicoli": "04. The Taste of the Alleys",
+  "05. Il Gotico Nascosto": "05. Hidden Gothic",
+  "I luoghi nascosti": "Hidden places",
+  "Attività": "Activities",
+  "Guidato da:": "Guided by:",
+  "1,5 ore": "1.5 hours",
+  "1,5 - 2 ore": "1.5 - 2 hours",
+  "1 ora": "1 hour",
+  
   // Form di prenotazione
   "Nome": "First Name",
   "Cognome": "Last Name",

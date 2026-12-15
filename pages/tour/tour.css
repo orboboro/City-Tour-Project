@@ -25,7 +25,7 @@ img { display: block; width: 100%; }
 
 /* ---------- Sezione iniziale (hero) ---------- */
 html { scroll-behavior: smooth; }
-.hero {
+.tour-hero {
     min-height: 60vh;
     display: flex;
     align-items: center;
@@ -38,10 +38,10 @@ html { scroll-behavior: smooth; }
         linear-gradient(rgba(20, 45, 32, 0.55), rgba(20, 45, 32, 0.7)),
         url("tour_imgs/tourfhd.jpg") center / cover no-repeat;
 }
-.hero-testo { max-width: 700px; animation: sale 0.9s ease-out both; }
-.hero h1 { font-size: 3.2rem; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5); }
-.hero p { font-size: 1.2rem; margin: 0 0 24px; }
-.hero-bottone { display: inline-block; text-decoration: none; margin-top: 0; }
+.tour-hero-testo { max-width: 700px; animation: sale 0.9s ease-out both; }
+.tour-hero h1 { font-size: 3.2rem; color:var(--avorio) ; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5); }
+.tour-hero p { font-size: 1.2rem; margin: 0 0 24px; }
+.tour-hero-bottone { display: inline-block; text-decoration: none; margin-top: 0; }
 
 /* ---------- Animazioni ---------- */
 @keyframes sale {
@@ -58,7 +58,7 @@ html { scroll-behavior: smooth; }
 
 /* Chi preferisce meno movimento non vede le animazioni */
 @media (prefers-reduced-motion: reduce) {
-    .hero-testo, .card { animation: none; }
+    .tour-hero-testo, .card { animation: none; }
     html { scroll-behavior: auto; }
 }
 
@@ -223,6 +223,6 @@ footer p { margin: 4px 0; }
 @media (max-width: 800px) {
     .griglia, .info-due { grid-template-columns: 1fr; }
     h1 { font-size: 2rem; }
-    .hero h1 { font-size: 2.2rem; }
+    .tour-hero h1 { font-size: 2.2rem; }
     .manifesto { padding: 25px; }
 }
