@@ -11,14 +11,14 @@ const recensioni = [
         tour: "Tour Gastronomico",
         voto: 5,
         testo: "Un'esperienza indimenticabile! La guida ci ha portati in friggitorie e pizzerie che da soli non avremmo mai trovato. Ogni assaggio era accompagnato da storie e curiosità sulla tradizione napoletana. Consigliatissimo a chi vuole mangiare davvero come un napoletano.",
-        foto: ["assets/images/recensioni/giulia1.jpg", "assets/images/recensioni/giulia2.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_gastronomico.jpg", "../../assets/images/recensioni/foto_recensione_tour_gastronomico_2.jpeg"]
     },
     {
         nome: "Marco T.",
         tour: "Tour Marittimo",
         voto: 5,
         testo: "Giornata splendida lungo la costa. Il panorama sul Vesuvio dal mare è mozzafiato e l'equipaggio è stato gentilissimo e preparato. Ottima organizzazione dall'inizio alla fine.",
-        foto: ["assets/images/recensioni/marco1.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_marittimo.jpg"]
     },
     {
         nome: "Sophie L.",
@@ -32,7 +32,7 @@ const recensioni = [
         tour: "Tour in Bici",
         voto: 4,
         testo: "Bel modo di scoprire la città, con tappe ben scelte. Unica pecca: qualche tratto di traffico intenso, ma la guida è stata sempre attenta alla sicurezza.",
-        foto: ["assets/images/recensioni/luca1.jpg"]
+        foto: ["../../assets/images/recensioni/foto_recensione_tour_bici.jpeg"]
     },
     {
         nome: "Famiglia Esposito",
@@ -101,10 +101,15 @@ function creaCard(recensione) {
 function mostra(lista, contenitore) {
     if (lista.length === 0) {
         contenitore.innerHTML = "<p>Nessuna recensione trovata per questo filtro.</p>";
-        return;
+    } else {
+        contenitore.innerHTML = lista.map(creaCard).join("");
     }
-    contenitore.innerHTML = lista.map(creaCard).join("");
+
+    if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+        traduciPagina("en");
+    }
 }
+
 
 
 /* =========================================
@@ -151,7 +156,9 @@ function applicaFiltro(nomeFiltro) {
 function aggiornaBacheca(nomeFiltro) {
     const risultati = applicaFiltro(nomeFiltro);
     mostra(risultati, filteredBoard);
-    resultsCount.textContent = "Recensioni trovate: " + risultati.length;
+    
+    const isInglese = localStorage.getItem("linguaSentieri") === "en";
+    resultsCount.textContent = (isInglese ? "Reviews found: " : "Recensioni trovate: ") + risultati.length;
 }
 
 // Al clic su un pulsante: evidenzialo e aggiorna la bacheca
@@ -177,9 +184,32 @@ const form = document.getElementById("review-form");
 const messaggio = document.getElementById("form-message");
 
 form.addEventListener("submit", function (evento) {
-    evento.preventDefault();   // blocca il ricaricamento della pagina
+    evento.preventDefault();
 
     const nome = document.getElementById("nome").value;
-    messaggio.textContent = "Grazie " + nome + "! La tua recensione è stata inviata.";
-    form.reset();              // svuota i campi
+    const isInglese = localStorage.getItem("linguaSentieri") === "en";
+    
+    messaggio.textContent = isInglese 
+        ? "Thank you " + nome + "! Your review has been submitted."
+        : "Grazie " + nome + "! La tua recensione è stata inviata.";
+        
+    form.reset();
 });
+
+// Funzione chiamata da navbar.js quando si preme EN / IT
+function aggiornaPaginaRecensioni() {
+    // Rigenera le 3 migliori
+    mostra(migliori3, topBoard);
+    
+    // Rigenera la bacheca filtrata e il contatore
+    const filtroAttivo = document.querySelector(".filter-btn.active");
+    aggiornaBacheca(filtroAttivo ? filtroAttivo.dataset.filter : "tutte");
+}
+
+// Controlla all'avvio se la pagina deve partire già in inglese
+document.addEventListener("DOMContentLoaded", function () {
+    if (localStorage.getItem("linguaSentieri") === "en") {
+        aggiornaPaginaRecensioni();
+    }
+});
+

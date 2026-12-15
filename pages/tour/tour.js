@@ -151,6 +151,11 @@ function mostraTour(filtro) {
             </article>`;
     }
     griglia.innerHTML = html;
+    
+    if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+    traduciPagina("en");
+    }
+
 }
 
 // Mostra/nasconde le informazioni dentro la card
@@ -189,6 +194,10 @@ function mostraTabella() {
             </tr>`;
     }
     corpo.innerHTML = html;
+
+    if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+    traduciPagina("en");
+    }
 }
 
 // ---------- FINESTRA (MODALE) ----------
@@ -215,6 +224,10 @@ function apriModale(i) {
     mostraFoto();
     document.getElementById("tour-modal").classList.remove("nascosto");
     document.body.style.overflow = "hidden";
+
+    if (localStorage.getItem("linguaSentieri") === "en" && typeof traduciPagina === "function") {
+    traduciPagina("en");
+    }
 }
 
 function chiudiModale() {

@@ -145,12 +145,14 @@ header nav ul li a:hover {
     color: var(--sand-color);
 }
 
-
 /* =========================================
    3. HERO SECTION
 ========================================= */
 
 .hero {
+    position: relative;
+    overflow: hidden;
+
     min-height: 600px;
     padding: 100px 30px;
 
@@ -159,19 +161,45 @@ header nav ul li a:hover {
     justify-content: center;
 
     text-align: center;
-
-    background:
-        linear-gradient(
-            rgba(20, 45, 32, 0.60),
-            rgba(20, 45, 32, 0.60)
-        ),
-        url("../assets/images/napoli.jpg");
-
-    background-size: cover;
-    background-position: center;
 }
 
+.hero-slides {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.hero-track {
+    display: flex;
+    height: 100%;
+    transition: transform 1s ease-in-out;
+}
+
+.hero-track img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Overlay verde scuro (resta fermo sopra le foto che scorrono) */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(20, 45, 32, 0.60);
+}
+
+
+
+
+
 .hero-content {
+    position: relative;
+    z-index: 2;
     max-width: 850px;
     color: var(--white);
 }
@@ -584,4 +612,28 @@ footer nav a:hover {
         gap: 15px;
     }
 
+}
+
+/* Transizione fluida per la barra e il logo nella Home */
+header nav {
+  transition: padding 0.3s ease;
+}
+
+header .logo img {
+  transition: height 0.3s ease, width 0.3s ease;
+}
+
+/* Stato compatto quando si scorre verso il basso */
+header.ridotta {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header.ridotta nav {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+header.ridotta .logo img {
+  height: 60px; /* Riduce l'altezza del logo grande durante lo scroll */
+  width: auto;
 }
