@@ -89,7 +89,12 @@ let tours = [
 
 
                 hotspots: [
-                { nome: "Spiaggetta delle Monache", coord: [40.818535, 14.212784], testo: " ", image: "Spiaggetta_delle_monache.jpg" }
+                { nome: "Spiaggetta delle Monache", coord: [40.818535, 14.212784], testo: "Incastonata ai piedi di Palazzo Donn'Anna e protetta da una scogliera artificiale, questa piccola cala sabbiosa prende il nome dalle suore del vicino convento che un tempo scendevano qui a fare il bagno in totale riservatezza. ", image: "Spiaggetta_delle_monache.jpg" },
+                { nome: "Grotta dei Tuoni", coord: [40.794075, 14.183875], testo: "La Grotta dei Tuoni deve il suo nome al caratteristico rimbombo acustico generato dalle onde che si infrangono all'interno della cavità, offrendo un'esperienza suggestiva da vivere nel silenzio dei mezzi a remi. ", image: "GrottaDeiTuoni.jpg" },
+                {nome: "Palazzo Donn'Anna", coord: [40.819745, 14.214447], testo: "Monumentale palazzo seicentesco progettato da Cosimo Fanzago per Anna Carafa e rimasto incompiuto, sorge direttamente sulle acque del golfo inglobando resti di epoca romana. ", image: "Palazzo Donn'Anna.jpg"},
+                {nome: "Villa Volpicelli", coord : [40.801782, 14.207331], testo: "Questa villa ottocentesca poggia su preesistenze archeologiche di età romana. Lungo il tratto di costa circostante si celano antiche peschiere scavate nel tufo per l'allevamento del pesce in epoca imperiale, oggi colonizzate dalla flora e fauna marina. ", image: "Villa Volpicelli.jpg "},
+                {nome: "Baia Trentaremi ", coord : [40.796507, 14.183103], testo: "Deve il nome alle trenta cavità(remi) presenti lungo le sue pareti, in parte frutto delle cave di tufo di epoca greco-romana. Le sue acque trasparenti e i fondali ricchi di Posidonia oceanica la rendono la tappa perfetta per il monitoraggio ambientale e l'osservazione dell'ecosistema costiero. ", image: "BaiaTrentaremi.jpg "},
+                {nome: "Riva Fiorita ", coord : [40.802168, 14.207170], testo: "Un piccolo e pittoresco borgo marinaro ai piedi di Villa Volpicelli, raggiungibile via terra solo attraverso una ripida stradina. Caratterizzata da un piccolo molo, barche di pescatori ormeggiate e acque limpide. ", image: "Riva Fiorita.jpg "},
                 
                 ]
             },{
@@ -97,7 +102,7 @@ let tours = [
     
     nome: "Sulla Schiena dei Vulcani",
     colore: "#2a9d8f",
-    descrizione: "",
+    descrizione: "In bici tra crateri e vulcani spenti",
     path: [
         [14.07539, 40.842017],
         [14.075143, 40.841954],
@@ -147,10 +152,11 @@ let tours = [
         [14.08504, 40.830458],
         [14.085642, 40.830773],
         [14.086287, 40.830972],
-        [14.086319, 40.830975],
+        [14.0862943, 40.8309838],
         [14.085931, 40.831113],
         [14.085432, 40.831152],
         [14.084436, 40.83126],
+        [14.0843782, 40.8313489],
         [14.084341, 40.831406],
         [14.08416, 40.831497],
         [14.084143, 40.831731],
@@ -203,16 +209,6 @@ let tours = [
         [14.086365, 40.832037],
         [14.086233, 40.832021],
         [14.086116, 40.832059],
-        [14.086161, 40.832065],
-        [14.085373, 40.831555],
-        [14.084345, 40.831342],
-        [14.084345, 40.831342],
-        [14.084401, 40.831344],
-        [14.084345, 40.831342],
-        [14.084345, 40.831342],
-        [14.085373, 40.831555],
-        [14.086161, 40.832065],
-        [14.086116, 40.832059],
         [14.086021, 40.832205],
         [14.085781, 40.832242],
         [14.08527, 40.832307],
@@ -220,9 +216,21 @@ let tours = [
         [14.084143, 40.831731],
         [14.08416, 40.831497],
         [14.084341, 40.831406],
+        [14.0843782, 40.8313489],
+        [14.085373, 40.831555],
+        [14.086161, 40.832065],
+        [14.085373, 40.831555],
+        [14.0843782, 40.8313489],
+        [14.084345, 40.831342],
+        [14.084345, 40.831342],
+        [14.084401, 40.831344],
+        [14.084345, 40.831342],
+        [14.084345, 40.831342],
+        [14.0843782, 40.8313489],
         [14.084436, 40.83126],
         [14.085432, 40.831152],
         [14.085931, 40.831113],
+        [14.0862943, 40.8309838],
         [14.086319, 40.830975],
         [14.087734, 40.831133],
         [14.089204, 40.831366],
@@ -285,7 +293,15 @@ let tours = [
         [14.124409, 40.82137],
         [14.124396, 40.821262],
         [14.124355, 40.821199],
-        [14.136273, 40.821519],
+        [14.12577, 40.821238],
+        [14.127157, 40.821334],
+        [14.128545, 40.821334],
+        [14.129961, 40.821284],
+        [14.132579, 40.82095],
+        [14.133158, 40.820761],
+        [14.133633, 40.820466],
+        [14.13453, 40.819863],
+        [14.135888, 40.819015],
         [14.13726, 40.818302],
         [14.137891, 40.818135],
         [14.138537, 40.817974],
@@ -322,6 +338,7 @@ let tours = [
         [14.164054, 40.814791],
         [14.164348, 40.815192],
         [14.166788, 40.814958],
+        [14.1668538, 40.8149592],
         [14.167354, 40.814968],
         [14.16791, 40.814935],
         [14.16805, 40.816388],
@@ -361,13 +378,13 @@ let tours = [
         [14.16805, 40.816388],
         [14.16791, 40.814935],
         [14.167354, 40.814968],
-        [14.166788, 40.814958],
-        [14.166871, 40.814894],
+        [14.1668538, 40.8149592],
         [14.166789, 40.815204],
         [14.166789, 40.815204],
         [14.166779, 40.815192],
         [14.166789, 40.815204],
         [14.166789, 40.815204],
+        [14.1668538, 40.8149592],
         [14.166871, 40.814894],
         [14.167011, 40.814638],
         [14.167302, 40.814123],
@@ -385,8 +402,9 @@ let tours = [
         [14.16076, 40.836444],
         [14.160741, 40.836636],
         [14.160604, 40.836798],
-        [14.160591, 40.836946],
+        [14.1605913, 40.8369431],
         [14.160598, 40.836949],
+        [14.1605913, 40.8369431],
         [14.160345, 40.836728],
         [14.160211, 40.836616],
         [14.16019, 40.836467],
@@ -406,7 +424,7 @@ let tours = [
         [14.16019, 40.836467],
         [14.160211, 40.836616],
         [14.160345, 40.836728],
-        [14.160598, 40.836949],
+        [14.1605913, 40.8369431],
         [14.160591, 40.836946],
         [14.160711, 40.837167],
         [14.16091, 40.837348],
@@ -426,20 +444,6 @@ let tours = [
         [14.164317, 40.842398],
         [14.164398, 40.8427],
         [14.164559, 40.843332],
-        [14.164554, 40.84333],
-        [14.164512, 40.843824],
-        [14.164394, 40.843836],
-        [14.164353, 40.843791],
-        [14.164325, 40.843706],
-        [14.1643, 40.843726],
-        [14.164325, 40.843706],
-        [14.164353, 40.843791],
-        [14.164394, 40.843836],
-        [14.164512, 40.843824],
-        [14.164554, 40.84333],
-        [14.164556, 40.843325],
-        [14.164554, 40.84333],
-        [14.164559, 40.843332],
         [14.164692, 40.843653],
         [14.164716, 40.8438],
         [14.164657, 40.843922],
@@ -448,6 +452,21 @@ let tours = [
         [14.164368, 40.843884],
         [14.164316, 40.843833],
         [14.164313, 40.84376],
+        [14.1643227, 40.8437079],
+        [14.1643, 40.843726],
+        [14.1643227, 40.8437079],
+        [14.164325, 40.843706],
+        [14.164353, 40.843791],
+        [14.164394, 40.843836],
+        [14.164512, 40.843824],
+        [14.164554, 40.84333],
+        [14.164556, 40.843325],
+        [14.164554, 40.84333],
+        [14.164512, 40.843824],
+        [14.164394, 40.843836],
+        [14.164353, 40.843791],
+        [14.164325, 40.843706],
+        [14.1643227, 40.8437079],
         [14.164366, 40.843474],
         [14.164346, 40.843197],
         [14.164297, 40.842973],
@@ -470,14 +489,20 @@ let tours = [
         [14.15951, 40.840398],
         [14.159388, 40.840408]
     
-
     ],
+                hotspots :[
+                    {nome: " Cratere degli Astroni ", coord : [40.8401608, 14.1590326], testo: " Un'ampia depressione vulcanica ben conservata, oggi oasi e riserva gestita dal WWF, caratterizzata da un fitto bosco di querce, laghetti interni e un microclima particolare dovuto al fondale concavo. ", image: "Cratere degli Astroni.jpg"},
+                    {nome: " Monte Nuovo ", coord : [40.833692, 14.088287], testo: " Nato in seguito a un'eruzione avvenuta nel settembre del 1538, è il vulcano più giovane d'Europa e rappresenta un esempio diretto e tangibile dei mutamenti legati al bradisismo e all'attività flegrea. ", image: "Monte nuovo.jpg"},
+                    {nome: " Lago d'Averno ", coord : [40.836038, 14.079065], testo: " Un lago craterico dalle acque scure e tranquille, circondato da pendii collinari e legato nell'immaginario antico come accesso agli Inferi. ", image: "Lago d'Averno.jpg"},
+                    {nome: " Stazione di Bagnoli ", coord : [40.815165, 14.166790], testo: " Comodo snodo ferroviario e metropolitano da cui iniziare a pedalare lasciandosi alle spalle il tessuto urbano per puntare verso l'entroterra vulcanico. È il punto ideale per regolare le bici, fare un breve briefing sull'itinerario e introdurre subito il contesto dinamico dei Campi Flegrei. ", image: "Stazione di Bagnoli.jpg"},
+                    
+                ]
             },
             {
                 
     nome: "I 414 Gradini delle Meraviglie",
     colore: "#f4a261",
-    descrizione: "",
+    descrizione: "Viste mozzafiato e giochi formativi",
     path: [
         [14.237281, 40.84242],
         [14.237169, 40.842589],
@@ -549,13 +574,20 @@ let tours = [
         [14.242911, 40.845931],
         [14.243193, 40.845771]
     ],
+        hotspots :[
+                        {nome: " Belvedere di San Martino ", coord : [40.844090, 14.240864], testo: " Situato sulla sommità della collina del Vomero accanto alla Certosa e a Castel Sant'Elmo, offre una vista panoramica a 360 gradi sul Golfo di Napoli, sul Vesuvio e sui tetti del centro storico. ", image: "Belvedere di San Martino.jpg"},
+                        {nome: " La Pedamentina di San Martino ", coord : [40.845849, 14.242817], testo: " Un'antica scalinata monumentale risalente al XIV secolo, composta da 414 gradini in piperno che collegano la collina del Vomero al centro antico. ", image: "Pedamentina di San Martino.jpg"},
+                        {nome: " Vigna ed Orti Urbani di San Martino ", coord : [40.844475, 14.242106], testo: " Lungo il fianco della Pedamentina si affacciano antichi terrazzamenti coltivati, vigneti storici e giardini pensili che sopravvivono nel cuore della città fin dall'epoca monastica. ", image: "Vigna_San_Martino.png"},
+                        {nome: " Borgo del Petraio ", coord : [40.843270, 14.236326], testo: " Un suggestivo dedalo pedonale di vicoli, rampe e scalinate strette che prende il nome dal terreno pietroso su cui sorse. ", image: "Borgo del Petraio.jpg"},
+                        
+                    ]
 
             },
             {
                 
     nome: "Il Sapore dei Vicoli",
     colore: "#9b5de5",
-    descrizione: "",
+    descrizione: "Street food e forni storici",
     path: [
         [14.249798, 40.859444],
         [14.25012, 40.859448],
@@ -581,65 +613,245 @@ let tours = [
         [14.256124, 40.855093],
         [14.25613, 40.855084]
     ],
+        hotspots :[
+                        {nome: " Porta di San Gennaro", coord : [40.855099, 14.256131], testo: " Antica porta monumentale risalente al periodo ducale e affrescata da Mattia Preti nel XVII secolo, segna lo storico varco d'ingresso tra le mura della città e il popoloso quartiere fuori le mura. ", image: "Porta di San Gennaro.jpg"},
+                        {nome: " Forni storici ", coord : [40.859028, 14.250904], testo: " Addentrandosi nella rete di vicoli, cortili e bassi del cuore della Sanità lontano dalle arterie principali, si incontrano piccoli forni a conduzione familiare che lavorano ancora con lievito madre e grani campani. ", image: "Panifici storici.jpg"},
+                        {nome: " Borgo dei Vergini ", coord : [40.856369, 14.255351], testo: " Subito oltre la porta si apre questa storica arteria commerciale che prende il nome da una fratria greco-romana (Eunostidi, giovani dediti alla temperanza). Lungo la strada e nelle traverse laterali convivono antichi palazzi nobiliari, banchi rionali, friggitorie e botteghe storiche. ", image: "Borgo dei Vergini.jpg"},
+                        {nome: " Mercati Rionali ", coord : [40.856734, 14.254868], testo: " Lungo l'antica arteria del Borgo dei Vergini, questo vivace mercato all'aperto è il cuore pulsante della quotidianità del quartiere. ", image: "Mercati.jpg "},
+                        
+                    ]
             },
             {
     nome: "Il Gotico Nascosto",
     colore: "#118ab2",
-    descrizione: "",
+    descrizione: "È una casa o una chiesa?",
     path: [
-        [14.258883, 40.854104],
-        [14.259149, 40.853653],
-        [14.259351, 40.853695],
-        [14.2594, 40.853607],
-        [14.259845, 40.853746],
-        [14.260944, 40.854083],
-        [14.261708, 40.854318],
-        [14.261982, 40.854549],
-        [14.262211, 40.854854],
-        [14.26456, 40.85409],
-        [14.266163, 40.853353],
-        [14.266114, 40.853243],
-        [14.266127, 40.853081],
-        [14.266181, 40.852758],
-        [14.266291, 40.852108],
-        [14.266505, 40.852126],
-        [14.266615, 40.851479],
-        [14.266401, 40.851396],
-        [14.266377, 40.851276],
-        [14.266432, 40.85117],
-        [14.266591, 40.851133],
-        [14.266694, 40.851124],
-        [14.266792, 40.851087],
-        [14.26622, 40.850649],
-        [14.266299, 40.850566],
-        [14.264992, 40.849721],
-        [14.265658, 40.847869],
-        [14.265377, 40.847786],
-        [14.265157, 40.847679],
-        [14.264937, 40.847573],
-        [14.264625, 40.847538],
-        [14.264625, 40.847538],
-        [14.264625, 40.847523],
-        [14.264665, 40.847356],
-        [14.264746, 40.847095],
-        [14.264792, 40.846785],
-        [14.264746, 40.847095],
-        [14.264665, 40.847356],
-        [14.264536, 40.847944],
-        [14.264294, 40.848721],
-        [14.264079, 40.849076],
-        [14.263953, 40.848988],
-        [14.263848, 40.848929],
-        [14.263718, 40.84907],
-        [14.263796, 40.849126],
-        [14.263884, 40.849187],
-        [14.263729, 40.84942],
-        [14.2636, 40.849616],
-        [14.263575, 40.849655],
-        [14.26356, 40.8499],
-        [14.263584, 40.850153],
-        [14.263612, 40.850384],
-        [14.263701, 40.850481]
-    ]
+        [
+            14.2586963,
+            40.854475
+          ],
+          [
+            14.259149,
+            40.853653
+          ],
+          [
+            14.259351,
+            40.853695
+          ],
+          [
+            14.2594,
+            40.853607
+          ],
+          [
+            14.259845,
+            40.853746
+          ],
+          [
+            14.260944,
+            40.854083
+          ],
+          [
+            14.261708,
+            40.854318
+          ],
+          [
+            14.261982,
+            40.854549
+          ],
+          [
+            14.262211,
+            40.854854
+          ],
+          [
+            14.26456,
+            40.85409
+          ],
+          [
+            14.266163,
+            40.853353
+          ],
+          [
+            14.266114,
+            40.853243
+          ],
+          [
+            14.266127,
+            40.853081
+          ],
+          [
+            14.266181,
+            40.852758
+          ],
+          [
+            14.266291,
+            40.852108
+          ],
+          [
+            14.266505,
+            40.852126
+          ],
+          [
+            14.266615,
+            40.851479
+          ],
+          [
+            14.266401,
+            40.851396
+          ],
+          [
+            14.266377,
+            40.851276
+          ],
+          [
+            14.266432,
+            40.85117
+          ],
+          [
+            14.266591,
+            40.851133
+          ],
+          [
+            14.266694,
+            40.851124
+          ],
+          [
+            14.266792,
+            40.851087
+          ],
+          [
+            14.26622,
+            40.850649
+          ],
+          [
+            14.266299,
+            40.850566
+          ],
+          [
+            14.264992,
+            40.849721
+          ],
+          [
+            14.265658,
+            40.847869
+          ],
+          [
+            14.265377,
+            40.847786
+          ],
+          [
+            14.265157,
+            40.847679
+          ],
+          [
+            14.264937,
+            40.847573
+          ],
+          [
+            14.264625,
+            40.847538
+          ],
+          [
+            14.264625,
+            40.847538
+          ],
+          [
+            14.264625,
+            40.847523
+          ],
+          [
+            14.264665,
+            40.847356
+          ],
+          [
+            14.264746,
+            40.847095
+          ],
+          [
+            14.2648136,
+            40.8467149
+          ],
+          [
+            14.2642515,
+            40.8465876
+          ],
+          [
+            14.264811,
+            40.8467169
+          ],
+          [
+            14.264746,
+            40.847095
+          ],
+          [
+            14.264665,
+            40.847356
+          ],
+          [
+            14.264536,
+            40.847944
+          ],
+          [
+            14.264294,
+            40.848721
+          ],
+          [
+            14.264079,
+            40.849076
+          ],
+          [
+            14.263953,
+            40.848988
+          ],
+          [
+            14.263848,
+            40.848929
+          ],
+          [
+            14.263718,
+            40.84907
+          ],
+          [
+            14.263796,
+            40.849126
+          ],
+          [
+            14.263884,
+            40.849187
+          ],
+          [
+            14.263729,
+            40.84942
+          ],
+          [
+            14.2636,
+            40.849616
+          ],
+          [
+            14.263575,
+            40.849655
+          ],
+          [
+            14.26356,
+            40.8499
+          ],
+          [
+            14.263584,
+            40.850153
+          ],
+          [
+            14.263612,
+            40.850384
+          ],
+          [
+            14.263701,
+            40.850481]
+    ],
+    hotspots :[
+                    {nome: " Basilica di San Pietro in Aram", coord : [40.851232, 14.266407], testo: " Considerata dalla tradizione il primo luogo di culto cristiano fondato a Napoli dopo l'arrivo dell'apostolo Pietro, conserva sotto la veste successiva preziose testimonianze medievali, tracce gotiche e una suggestiva cripta sotterranea con le antiche terre sante di sepoltura. ", image: "Basilica di San Pietro in Aram.jpg"},
+                    {nome: " Arco di Sant'Eligio", coord : [40.846577, 14.264253], testo: " Situato a ridosso di Piazza Mercato, questo complesso fondato in età angioina come ospedale e chiesa presenta uno spettacolare arco gotico sormontato da un antico orologio e legato a suggestive leggende popolari sulla giustizia e sul destino dei condannati. ", image: "Arco di Sant'Eligio.jpg "},
+                    {nome: " Santa Maria Donnaregina Vecchia ", coord : [40.854401, 14.258728], testo: " Nascosta alle spalle della più nota chiesa barocca, questa perla del gotico angioino voluta dalla regina Maria d'Ungheria custodisce nel coro delle monache uno dei più straordinari cicli di affreschi trecenteschi di scuola cavalliniana e giottesca dell'Italia meridionale. ", image: "Santa Maria Donnaregina Vecchia.jpg "},
+                    {nome: " Piazza Calenda ", coord : [40.850390, 14.263577], testo: " Punto d'incontro simbolico alle porte del quartiere, dove affiorano i resti delle antiche mura greche di Neapolis, ribattezzate dalla tradizione popolare ('o cippo a Furcella). ", image: "Cippo a Forcella.jpg "},
+                    
+                ]
 }
             ];
